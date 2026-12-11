@@ -1,0 +1,1550 @@
+
+/* =====================================
+   MEDISENSE AI - SAGE GREEN THEME
+===================================== */
+
+:root {
+    --forest: #294B38;
+    --green: #426B4B;
+    --sage: #E3EDE0;
+    --background: #F3F6F0;
+    --white: #FFFFFF;
+    --text: #304B39;
+    --muted: #7B8B7D;
+    --border: #E2EAE0;
+}
+
+.stApp {
+    background: var(--background) !important;
+    color: var(--text) !important;
+    font-family: "Segoe UI", sans-serif;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 100%;
+    padding: 1.5rem 2.5rem 3rem !important;
+}
+
+[data-testid="stHeader"] {
+    background: #FFFFFF !important;
+}
+
+footer {
+    visibility: hidden;
+}
+
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+[data-testid="stSidebar"] {
+    background: var(--forest) !important;
+    min-width: 280px;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding: 1.3rem 1rem;
+}
+
+/* BRAND */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 18px 4px 28px;
+    border-bottom: 1px solid #56715D;
+    margin-bottom: 22px;
+}
+
+.brand-logo {
+    width: 46px;
+    height: 46px;
+    background: #E6EFE2;
+    color: #294B38 !important;
+    border-radius: 14px;
+    font-size: 27px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.brand h2 {
+    color: #FFFFFF !important;
+    font-size: 25px !important;
+    font-weight: 800 !important;
+    margin: 0;
+    white-space: nowrap;
+    letter-spacing: -0.5px;
+}
+
+.brand p {
+    color: #D3E1D1 !important;
+    font-size: 11px !important;
+    margin: 5px 0 0;
+    white-space: nowrap;
+}
+
+/* NAVIGATION */
+
+.nav-label {
+    color: #BFD0BD !important;
+    font-size: 10px !important;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin: 25px 0 10px;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    min-height: 43px;
+    border-radius: 10px !important;
+    text-align: left !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    padding: 9px 12px !important;
+    margin-bottom: 5px;
+    transition: 0.2s ease;
+}
+
+[data-testid="stSidebar"] .stButton button[kind="primary"] {
+    background: #587B5D !important;
+    border: 1px solid #91A88D !important;
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] .stButton button[kind="secondary"] {
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] .stButton button[kind="secondary"]:hover {
+    background: #3D6147 !important;
+    border-color: #6B876E !important;
+}
+
+/* SIDEBAR BOTTOM */
+
+.sidebar-bottom {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #365A43;
+    border-radius: 13px;
+    margin-top: 30px;
+}
+
+.sidebar-leaf {
+    font-size: 25px;
+}
+
+.sidebar-bottom b {
+    color: #FFFFFF !important;
+    font-size: 12px;
+}
+
+.sidebar-bottom p {
+    color: #D0DDCF !important;
+    font-size: 10px;
+    margin: 4px 0 0;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.portal-label {
+    color: #527257 !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    padding-top: 10px;
+    white-space: nowrap;
+}
+
+[data-testid="stMainBlockContainer"] [data-testid="stTextInput"] input {
+    min-height: 43px;
+    background: #FFFFFF !important;
+    color: var(--forest) !important;
+    border: 1px solid #DDE6D9 !important;
+    border-radius: 10px !important;
+    font-size: 13px !important;
+}
+
+[data-testid="stMainBlockContainer"] [data-testid="stSelectbox"] div[data-baseweb="select"] {
+    background: #FFFFFF !important;
+    border: 1px solid #DDE6D9 !important;
+    border-radius: 10px !important;
+    min-height: 43px;
+}
+
+[data-testid="stMainBlockContainer"] [data-testid="stSelectbox"] div {
+    color: var(--forest) !important;
+    font-size: 13px !important;
+}
+
+.header-line {
+    border-bottom: 1px solid #E0E8DC;
+    margin: 8px 0 22px;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    background: linear-gradient(115deg, #DFEBDD, #F9FBF7);
+    border: 1px solid #D6E4D3;
+    border-radius: 20px;
+    padding: 30px 34px;
+    min-height: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px 0 28px;
+}
+
+.hero h1 {
+    color: var(--forest) !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    margin: 7px 0;
+}
+
+.hero p {
+    color: #667A69 !important;
+    font-size: 14px;
+}
+
+.eyebrow {
+    color: #66866B !important;
+    font-size: 10px !important;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.hero-symbol {
+    width: 95px;
+    height: 95px;
+    background: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    flex-shrink: 0;
+}
+
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.section-heading {
+    color: var(--forest) !important;
+    font-size: 21px !important;
+    font-weight: 750 !important;
+    margin: 18px 0;
+}
+
+.page-title {
+    color: var(--forest) !important;
+    font-size: 29px !important;
+    font-weight: 800 !important;
+    margin: 10px 0 20px;
+}
+
+
+/* =====================================
+   METRIC CARDS
+===================================== */
+
+.metric-card {
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    padding: 20px;
+    min-height: 160px;
+    box-shadow: 0 5px 18px rgba(43, 75, 52, 0.05);
+    transition: 0.25s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 22px rgba(43, 75, 52, 0.10);
+}
+
+.metric-icon {
+    width: 42px;
+    height: 42px;
+    background: #EAF1E7;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #426B4B;
+    font-size: 23px;
+}
+
+.metric-card p {
+    color: #788779 !important;
+    font-size: 10px !important;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    margin: 14px 0 3px;
+}
+
+.metric-card h2 {
+    color: var(--forest) !important;
+    font-size: 28px !important;
+    font-weight: 800;
+    margin: 0;
+}
+
+.metric-card span {
+    color: #8A998A !important;
+    font-size: 11px;
+}
+
+
+/* =====================================
+   AI BANNER
+===================================== */
+
+.ai-banner {
+    background: #FFFFFF;
+    border: 1px solid #DFE9DB;
+    border-radius: 18px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 30px 0 12px;
+    box-shadow: 0 4px 16px rgba(43, 75, 52, 0.04);
+}
+
+.ai-symbol {
+    width: 55px;
+    height: 55px;
+    background: #E8F0E4;
+    color: #426B4B;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+    flex-shrink: 0;
+}
+
+.ai-banner h3 {
+    color: var(--forest) !important;
+    font-size: 19px !important;
+    margin: 5px 0;
+}
+
+.ai-banner p {
+    color: #718073 !important;
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* =====================================
+   REPORT AND APPOINTMENT ITEMS
+===================================== */
+
+.item-card {
+    background: #FFFFFF;
+    border: 1px solid #E4EBE1;
+    border-radius: 13px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 11px;
+    box-shadow: 0 3px 12px rgba(43, 75, 52, 0.03);
+    transition: 0.2s ease;
+}
+
+.item-card:hover {
+    border-color: #B9CFB5;
+    transform: translateY(-2px);
+}
+
+.item-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    background: #EDF3E9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.item-info {
+    flex: 1;
+}
+
+.item-info b {
+    color: #36533C !important;
+    font-size: 13px;
+}
+
+.item-info p {
+    color: #89958A !important;
+    font-size: 11px;
+    margin: 5px 0 0;
+}
+
+.item-status {
+    background: #EAF2E7;
+    color: #426A49 !important;
+    border-radius: 20px;
+    padding: 5px 9px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.stButton button {
+    border-radius: 10px !important;
+    font-weight: 650 !important;
+    transition: 0.2s ease;
+}
+
+.stButton button[kind="primary"] {
+    background: #426B4B !important;
+    color: #FFFFFF !important;
+    border: 1px solid #426B4B !important;
+}
+
+.stButton button[kind="primary"]:hover {
+    background: #294B38 !important;
+    border-color: #294B38 !important;
+}
+
+.stButton button[kind="secondary"] {
+    background: #FFFFFF !important;
+    color: #426B4B !important;
+    border: 1px solid #D6E3D3 !important;
+}
+
+
+/* =====================================
+   FORMS
+===================================== */
+
+.stTextArea textarea,
+.stNumberInput input,
+.stDateInput input {
+    background: #FFFFFF !important;
+    color: var(--forest) !important;
+    border: 1px solid #D9E4D6 !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+.disclaimer {
+    color: #849185 !important;
+    font-size: 10px;
+    text-align: center;
+    padding: 25px 0 5px;
+}
+
+hr {
+    border-color: #E0E8DC !important;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    [data-testid="stMainBlockContainer"] {
+        padding: 1rem !important;
+    }
+
+    .hero {
+        padding: 22px;
+    }
+
+    .hero h1 {
+        font-size: 24px !important;
+    }
+
+    .hero-symbol {
+        width: 70px;
+        height: 70px;
+        font-size: 36px;
+    }
+
+    .brand h2 {
+        font-size: 21px !important;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .metric-card {
+        padding: 14px;
+    }
+
+    .item-card {
+        padding: 12px;
+    }
+
+    .hero {
+        padding: 18px;
+    }
+
+    .hero h1 {
+        font-size: 21px !important;
+    }
+}
+/* =====================================
+   ADDITIONAL PORTAL & COMPONENT STYLES
+===================================== */
+
+.card-box {
+    background: #FFFFFF;
+    border: 1px solid #E2EAE0;
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(43, 75, 52, 0.04);
+}
+
+.card-box h4 {
+    color: var(--forest) !important;
+    margin: 0 0 6px;
+    font-size: 16px !important;
+    font-weight: 750 !important;
+}
+
+.card-box p {
+    color: #667A69 !important;
+    font-size: 13px;
+    margin: 3px 0;
+}
+
+.badge-green {
+    display: inline-block;
+    background: #E3EDE0;
+    color: #294B38 !important;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.badge-amber {
+    display: inline-block;
+    background: #FDF3DC;
+    color: #8A5A00 !important;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* CHAT BUBBLES */
+.chat-user {
+    background: #294B38;
+    color: #FFFFFF !important;
+    padding: 13px 16px;
+    border-radius: 16px 16px 4px 16px;
+    margin: 8px 0 8px 18%;
+    font-size: 13.5px;
+}
+
+.chat-ai {
+    background: #FFFFFF;
+    color: #304B39 !important;
+    border: 1px solid #DCE6D9;
+    padding: 14px 16px;
+    border-radius: 16px 16px 16px 4px;
+    margin: 8px 14% 8px 0;
+    font-size: 13.5px;
+    box-shadow: 0 3px 10px rgba(43, 75, 52, 0.04);
+}
+
+/* STEPPER */
+.step-pill-active {
+    background: #294B38;
+    color: #FFFFFF !important;
+    padding: 8px 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.step-pill-done {
+    background: #E3EDE0;
+    color: #294B38 !important;
+    padding: 8px 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.step-pill-todo {
+    background: #FFFFFF;
+    color: #8A998A !important;
+    border: 1px solid #E2EAE0;
+    padding: 8px 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* MAP PLACEHOLDER */
+.map-box {
+    background: linear-gradient(135deg, #E8F0E5 0%, #F4F8F2 100%);
+    border: 1.5px dashed #8FA98C;
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    color: #304B39 !important;
+    margin: 12px 0 18px;
+}
+[data-testid="stExpandSidebarButton"],
+[data-testid="collapsedControl"] {
+    background: #294B38 !important;
+    color: #FFFFFF !important;
+    border-radius: 8px !important;
+}
+/* =====================================
+   HEADER & SIDEBAR ALIGNMENT FIX
+===================================== */
+
+/* Top Streamlit default bar ki height kam karein taaki search bar proper position par aaye */
+[data-testid="stHeader"] {
+    height: 2.2rem !important;
+    background: transparent !important;
+}
+
+/* Main content ko top se thoda neeche laayein taaki search aur language bar chipke nahi */
+[data-testid="stMainBlockContainer"] {
+    padding-top: 2.6rem !important;
+}
+
+/* Top header row ke saare items (Portal label, Search, Language, Profile) ek line mein center align hon */
+.portal-label {
+    padding-top: 12px !important;
+    display: flex;
+    align-items: center;
+}
+
+[data-testid="stMainBlockContainer"] [data-testid="stTextInput"],
+[data-testid="stMainBlockContainer"] [data-testid="stSelectbox"],
+[data-testid="stMainBlockContainer"] [data-testid="stButton"] {
+    margin-top: 2px !important;
+}
+
+/* Sidebar ki top aur internal spacing compact karein taaki items upar-neeche clean dikhein */
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 0.6rem !important;
+    padding-bottom: 1rem !important;
+}
+
+.brand {
+    padding: 8px 4px 16px !important;
+    margin-bottom: 12px !important;
+}
+
+.nav-label {
+    margin: 14px 0 6px !important;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    min-height: 38px !important;
+    padding: 6px 12px !important;
+    margin-bottom: 3px !important;
+}
+
+/* Sidebar selectbox (Active Workspace) ka text dark forest green rakhein taaki white background par clearly dikhe */
+[data-testid="stSidebar"] [data-testid="stSelectbox"] div[data-baseweb="select"] {
+    background: #365A43 !important;
+    border: 1px solid #6B876E !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stSelectbox"] div {
+    color: #FFFFFF !important;
+}
+
+.sidebar-bottom {
+    margin-top: 16px !important;
+    padding: 12px !important;
+}
+/* =====================================
+   GLOBAL INPUT, DROPDOWN & COLOR FIXES
+===================================== */
+
+/* Force clean light theme contrast on all Streamlit widgets */
+[data-testid="stMainBlockContainer"] label,
+[data-testid="stMainBlockContainer"] .stMarkdown p,
+[data-testid="stMainBlockContainer"] .stRadio label span,
+[data-testid="stMainBlockContainer"] .stCheckbox label span {
+    color: #304B39 !important;
+}
+
+/* Multiselect, Selectbox & Text/Number Inputs */
+[data-testid="stMainBlockContainer"] div[data-baseweb="select"] > div,
+[data-testid="stMainBlockContainer"] div[data-baseweb="input"] > div,
+[data-testid="stMainBlockContainer"] textarea {
+    background-color: #FFFFFF !important;
+    color: #294B38 !important;
+    border: 1px solid #C8D9C5 !important;
+    border-radius: 10px !important;
+}
+
+/* Selected tags inside Multiselect (Symptoms) */
+span[data-baseweb="tag"] {
+    background-color: #294B38 !important;
+    color: #FFFFFF !important;
+    border-radius: 8px !important;
+}
+span[data-baseweb="tag"] span {
+    color: #FFFFFF !important;
+}
+
+/* Dropdown menu list items */
+ul[role="listbox"] {
+    background-color: #FFFFFF !important;
+}
+ul[role="listbox"] li {
+    color: #294B38 !important;
+}
+ul[role="listbox"] li:hover {
+    background-color: #E3EDE0 !important;
+}
+
+/* Alerts (st.info, st.success, st.warning) readable dark text */
+[data-testid="stAlert"] {
+    background-color: #EAF2E7 !important;
+    color: #294B38 !important;
+    border: 1px solid #B7CEB4 !important;
+}
+[data-testid="stAlert"] p {
+    color: #294B38 !important;
+}
+
+/* Disabled slot button styling */
+.stButton button:disabled {
+    background-color: #F0F3EE !important;
+    color: #9AA79B !important;
+    border: 1px dashed #CBD6C9 !important;
+    opacity: 0.75 !important;
+}
+/* =====================================
+   FIX 1: BLACK BLOCKS, TEXT CONTRAST & BRAND SIZE
+===================================== */
+
+/* 1. Sidebar Brand Title & Tagline (+2px larger) */
+.brand h2 {
+    font-size: 27px !important;
+    color: #FFFFFF !important;
+}
+
+.brand p {
+    font-size: 13px !important;
+    color: #E3EDE0 !important;
+}
+
+/* 2. Download Summary Button (My Health Reports) — Fix Black Box */
+[data-testid="stDownloadButton"] button {
+    background-color: #294B38 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #294B38 !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stDownloadButton"] button:hover {
+    background-color: #3D6B4F !important;
+    color: #FFFFFF !important;
+}
+
+[data-testid="stDownloadButton"] button p,
+[data-testid="stDownloadButton"] button span {
+    color: #FFFFFF !important;
+}
+
+/* 3. Body Orientation & All Radio/Checkbox Text — Fix White Text on Light BG */
+[data-testid="stMainBlockContainer"] [data-testid="stRadio"] label,
+[data-testid="stMainBlockContainer"] [data-testid="stRadio"] p,
+[data-testid="stMainBlockContainer"] [data-testid="stRadio"] span,
+[data-testid="stMainBlockContainer"] [data-testid="stCheckbox"] label,
+[data-testid="stMainBlockContainer"] [data-testid="stCheckbox"] p,
+[data-testid="stMainBlockContainer"] [data-testid="stCheckbox"] span {
+    color: #294B38 !important;
+    font-weight: 600 !important;
+}
+
+/* 4. Create Account, Forms & Number Inputs — Fix All Black Boxes */
+[data-testid="stForm"],
+[data-testid="stMainBlockContainer"] input,
+[data-testid="stMainBlockContainer"] textarea,
+[data-testid="stMainBlockContainer"] [data-baseweb="base-input"],
+[data-testid="stMainBlockContainer"] [data-baseweb="input"],
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    color: #294B38 !important;
+    -webkit-text-fill-color: #294B38 !important;
+    border-color: #C5D7C2 !important;
+}
+
+[data-testid="stForm"] {
+    border: 1px solid #DCE6D9 !important;
+    border-radius: 16px !important;
+    padding: 20px !important;
+    box-shadow: 0 4px 14px rgba(43, 75, 52, 0.04) !important;
+}
+
+/* Number input +/- buttons & Form Submit buttons */
+[data-testid="stNumberInput"] button {
+    background-color: #E3EDE0 !important;
+    color: #294B38 !important;
+    border: none !important;
+}
+
+[data-testid="stFormSubmitButton"] button {
+    background-color: #294B38 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #294B38 !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stFormSubmitButton"] button p {
+    color: #FFFFFF !important;
+}
+
+/* File Uploader Dropzone — Fix Black Upload Box */
+[data-testid="stFileUploader"] section {
+    background-color: #FFFFFF !important;
+    border: 1.5px dashed #8FA98C !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stFileUploader"] section * {
+    color: #294B38 !important;
+}
+
+[data-testid="stFileUploader"] section button {
+    background-color: #E3EDE0 !important;
+    color: #294B38 !important;
+    border: 1px solid #8FA98C !important;
+}
+/* =====================================
+   FIX 1B: EXPANDER, LABELS & PROFILE TEXT VISIBILITY
+===================================== */
+
+/* 1. AI Health Assistant Expander (Follow-up & Screening Box) */
+[data-testid="stExpander"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #C8D9C5 !important;
+    border-radius: 14px !important;
+}
+
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] summary *,
+[data-testid="stExpanderDetails"],
+[data-testid="stExpanderDetails"] p,
+[data-testid="stExpanderDetails"] label,
+[data-testid="stExpanderDetails"] span,
+[data-testid="stExpanderDetails"] div {
+    color: #294B38 !important;
+}
+
+/* 2. All Widget Labels (Profile & Settings, Assessment, Forms) */
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] label,
+[data-testid="stWidgetLabel"] span {
+    color: #43825e !important;
+    font-weight: 600 !important;
+}
+
+/* 3. Selectbox & Dropdown Selected Text (Profile & Settings + Assessment) */
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] span,
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] div {
+    color: #459a6a !important;
+    -webkit-text-fill-color: #294B38 !important;
+}
+
+/* 4. Tabs (Health History) Text Color */
+[data-testid="stTabs"] button p {
+    color: #3e9f68 !important;
+    font-weight: 600 !important;
+}
+/* =====================================
+   UNIVERSAL BLOCK & INSIDE-TEXT COLOR LOCK
+===================================== */
+
+/* Har custom card aur block ke andar solid white background aur dark green text */
+.card-box,
+.metric-card,
+.item-card,
+.chat-ai,
+.map-box {
+    background-color: #FFFFFF !important;
+    color: #294B38 !important;
+}
+
+.card-box *,
+.metric-card *,
+.item-card *,
+.chat-ai *,
+.map-box * {
+    color: #294B38 !important;
+}
+
+/* Badges ka text bhi clearly visible rahe */
+.badge-green,
+.item-status {
+    background-color: #E3EDE0 !important;
+    color: #294B38 !important;
+}
+
+.badge-amber {
+    background-color: #FDF3DC !important;
+    color: #7A4E00 !important;
+}
+
+/* User chat bubble (dark green box par white text) */
+.chat-user,
+.chat-user * {
+    background-color: #294B38 !important;
+    color: #FFFFFF !important;
+}
+
+/* Har Streamlit input/select/expander/form box ke andar dark green text */
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] *,
+[data-testid="stMainBlockContainer"] [data-baseweb="input"] *,
+[data-testid="stMainBlockContainer"] [data-baseweb="base-input"] *,
+[data-testid="stMainBlockContainer"] input,
+[data-testid="stMainBlockContainer"] textarea,
+[data-testid="stExpander"] *,
+[data-testid="stForm"] label,
+[data-testid="stForm"] p,
+[data-testid="stForm"] span {
+    color: #294B38 !important;
+    -webkit-text-fill-color: #294B38 !important;
+}
+
+/* Primary buttons aur Download buttons par hamesha white text */
+.stButton button[kind="primary"],
+.stButton button[kind="primary"] *,
+[data-testid="stDownloadButton"] button,
+[data-testid="stDownloadButton"] button *,
+[data-testid="stFormSubmitButton"] button,
+[data-testid="stFormSubmitButton"] button * {
+    background-color: #294B38 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+/* =====================================
+   FIX: SYMPTOMS TAGS & AI ASSISTANT EXPANDER
+===================================== */
+
+/* 1. Symptoms Multiselect Selected Tags (Dark Green Box + Crisp White Text) */
+[data-testid="stMainBlockContainer"] span[data-baseweb="tag"] {
+    background-color: #294B38 !important;
+    color: #FFFFFF !important;
+    border-radius: 8px !important;
+}
+
+[data-testid="stMainBlockContainer"] span[data-baseweb="tag"] *,
+[data-testid="stMainBlockContainer"] span[data-baseweb="tag"] span,
+[data-testid="stMainBlockContainer"] span[data-baseweb="tag"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Symptoms Dropdown List & Input Box (Solid White BG + Dark Green Text) */
+[data-testid="stMainBlockContainer"] div[data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    border: 1.5px solid #8FA98C !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="popover"] ul,
+[data-baseweb="popover"] li {
+    background-color: #FFFFFF !important;
+    color: #294B38 !important;
+    -webkit-text-fill-color: #294B38 !important;
+}
+
+[data-baseweb="popover"] li:hover {
+    background-color: #E3EDE0 !important;
+}
+
+/* 2. AI Health Assistant — Interactive Follow-up Expander Box */
+[data-testid="stExpander"] {
+    background-color: #FFFFFF !important;
+    border: 1.5px solid #B7CEB4 !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+}
+
+[data-testid="stExpander"] summary {
+    background-color: #EAF2E7 !important;
+    padding: 12px 16px !important;
+}
+
+[data-testid="stExpander"] summary *,
+[data-testid="stExpander"] summary svg {
+    color: #294B38 !important;
+    fill: #294B38 !important;
+    -webkit-text-fill-color: #294B38 !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stExpanderDetails"] {
+    background-color: #FFFFFF !important;
+    padding: 14px 16px !important;
+}
+
+[data-testid="stExpanderDetails"] p,
+[data-testid="stExpanderDetails"] label,
+[data-testid="stExpanderDetails"] span {
+    color: #294B38 !important;
+    -webkit-text-fill-color: #294B38 !important;
+}
+/* Fix Chat Input Dark Container */
+[data-testid="stChatInput"],
+[data-testid="stChatInput"] > div {
+    background-color: #FFFFFF !important;
+    border: 1.5px solid #B7CEB4 !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    background-color: #FFFFFF !important;
+    color: #294B38 !important;
+    -webkit-text-fill-color: #294B38 !important;
+}
+
+
+/* =====================================
+   GLOBAL READABILITY & TEXT SIZE UPDATE
+   MEDISENSE AI
+===================================== */
+
+/* Base application typography */
+.stApp {
+    font-size: 16px !important;
+}
+
+/* General text */
+[data-testid="stMainBlockContainer"] p,
+[data-testid="stMainBlockContainer"] li,
+[data-testid="stMainBlockContainer"] small {
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+}
+
+/* Main headings */
+[data-testid="stMainBlockContainer"] h1 {
+    font-size: 32px !important;
+    line-height: 1.3 !important;
+}
+
+[data-testid="stMainBlockContainer"] h2 {
+    font-size: 26px !important;
+    line-height: 1.35 !important;
+}
+
+[data-testid="stMainBlockContainer"] h3 {
+    font-size: 21px !important;
+    line-height: 1.4 !important;
+}
+
+[data-testid="stMainBlockContainer"] h4 {
+    font-size: 18px !important;
+}
+
+/* Sidebar text */
+[data-testid="stSidebar"] {
+    font-size: 15px !important;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    font-size: 15px !important;
+    min-height: 44px !important;
+}
+
+.brand h2 {
+    font-size: 27px !important;
+}
+
+.brand p {
+    font-size: 14px !important;
+}
+
+.nav-label {
+    font-size: 12px !important;
+}
+
+/* Form labels */
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p,
+[data-testid="stMainBlockContainer"] label {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+/* Input fields and dropdowns */
+[data-testid="stMainBlockContainer"] input,
+[data-testid="stMainBlockContainer"] textarea,
+[data-testid="stMainBlockContainer"] [data-baseweb="select"],
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] div {
+    font-size: 15px !important;
+}
+
+/* Buttons */
+[data-testid="stMainBlockContainer"] .stButton button,
+[data-testid="stFormSubmitButton"] button,
+[data-testid="stDownloadButton"] button {
+    font-size: 15px !important;
+    min-height: 42px;
+}
+
+/* Custom metric cards */
+.metric-card p {
+    font-size: 13px !important;
+}
+
+.metric-card h2 {
+    font-size: 30px !important;
+}
+
+.metric-card span {
+    font-size: 13px !important;
+}
+
+/* Report and appointment cards */
+.item-info b {
+    font-size: 15px !important;
+}
+
+.item-info p {
+    font-size: 13px !important;
+}
+
+.item-status {
+    font-size: 12px !important;
+}
+
+/* Custom cards */
+.card-box h4 {
+    font-size: 19px !important;
+}
+
+.card-box p {
+    font-size: 15px !important;
+}
+
+/* Doctor portal and patient information */
+.portal-label {
+    font-size: 14px !important;
+}
+
+.section-heading {
+    font-size: 23px !important;
+}
+
+.page-title {
+    font-size: 32px !important;
+}
+
+/* Badges and supporting text */
+.badge-green,
+.badge-amber {
+    font-size: 12px !important;
+}
+
+.disclaimer {
+    font-size: 12px !important;
+}
+
+/* Tabs */
+[data-testid="stTabs"] button {
+    font-size: 15px !important;
+}
+
+/* Alerts and notifications */
+[data-testid="stAlert"] p {
+    font-size: 15px !important;
+}
+
+/* Expanders */
+[data-testid="stExpander"] summary {
+    font-size: 15px !important;
+}
+
+[data-testid="stExpanderDetails"] {
+    font-size: 15px !important;
+}
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+    [data-testid="stMainBlockContainer"] h1 {
+        font-size: 27px !important;
+    }
+
+    [data-testid="stMainBlockContainer"] h2 {
+        font-size: 23px !important;
+    }
+
+    [data-testid="stMainBlockContainer"] p {
+        font-size: 14px !important;
+    }
+}
+
+/* =====================================
+   GLOBAL TEXT SIZE & READABILITY FIX
+===================================== */
+
+/* Base application font */
+html,
+body,
+.stApp {
+    font-size: 17px !important;
+}
+
+/* Main content text */
+[data-testid="stMainBlockContainer"] {
+    font-size: 17px !important;
+}
+
+[data-testid="stMainBlockContainer"] p,
+[data-testid="stMainBlockContainer"] li,
+[data-testid="stMainBlockContainer"] label,
+[data-testid="stMainBlockContainer"] .stMarkdown {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+}
+
+/* Headings */
+[data-testid="stMainBlockContainer"] h1 {
+    font-size: 32px !important;
+}
+
+[data-testid="stMainBlockContainer"] h2 {
+    font-size: 27px !important;
+}
+
+[data-testid="stMainBlockContainer"] h3 {
+    font-size: 22px !important;
+}
+
+[data-testid="stMainBlockContainer"] h4 {
+    font-size: 19px !important;
+}
+
+/* Sidebar text */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] .stMarkdown {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    font-size: 15px !important;
+    min-height: 44px !important;
+}
+
+/* Inputs and dropdowns */
+[data-testid="stMainBlockContainer"] input,
+[data-testid="stMainBlockContainer"] textarea,
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] {
+    font-size: 16px !important;
+}
+
+[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] label {
+    font-size: 16px !important;
+    font-weight: 650 !important;
+}
+
+/* Buttons */
+.stButton button,
+[data-testid="stFormSubmitButton"] button,
+[data-testid="stDownloadButton"] button {
+    font-size: 15px !important;
+    min-height: 42px !important;
+}
+
+/* Cards and metrics */
+.card-box p,
+.item-info p,
+.ai-banner p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+}
+
+.card-box h4 {
+    font-size: 19px !important;
+}
+
+.metric-card p {
+    font-size: 13px !important;
+}
+
+.metric-card h2 {
+    font-size: 30px !important;
+}
+
+.metric-card span {
+    font-size: 14px !important;
+}
+
+/* Doctor portal report and appointment text */
+.item-info b {
+    font-size: 16px !important;
+}
+
+.item-status,
+.badge-green,
+.badge-amber {
+    font-size: 13px !important;
+}
+
+/* Tabs and expanders */
+[data-testid="stTabs"] button {
+    font-size: 15px !important;
+}
+
+[data-testid="stExpander"] summary {
+    font-size: 16px !important;
+}
+
+/* Keep mobile text readable */
+@media (max-width: 600px) {
+    [data-testid="stMainBlockContainer"] p,
+    [data-testid="stMainBlockContainer"] label {
+        font-size: 15px !important;
+    }
+
+    [data-testid="stMainBlockContainer"] h1 {
+        font-size: 26px !important;
+    }
+}
+
+/* =====================================
+   GLOBAL TYPOGRAPHY & READABILITY
+===================================== */
+
+/* Base application text */
+.stApp {
+    font-size: 16px !important;
+}
+
+/* Main content text */
+[data-testid="stMainBlockContainer"] p,
+[data-testid="stMainBlockContainer"] li,
+[data-testid="stMainBlockContainer"] label,
+[data-testid="stMainBlockContainer"] span {
+    font-size: 15px;
+}
+
+/* Headings */
+[data-testid="stMainBlockContainer"] h1 {
+    font-size: 32px !important;
+}
+
+[data-testid="stMainBlockContainer"] h2 {
+    font-size: 27px !important;
+}
+
+[data-testid="stMainBlockContainer"] h3 {
+    font-size: 23px !important;
+}
+
+[data-testid="stMainBlockContainer"] h4 {
+    font-size: 19px !important;
+}
+
+/* Sidebar text */
+[data-testid="stSidebar"] {
+    font-size: 16px !important;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    font-size: 15px !important;
+    min-height: 44px !important;
+}
+
+/* Form labels and inputs */
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p {
+    font-size: 15px !important;
+}
+
+[data-testid="stMainBlockContainer"] input,
+[data-testid="stMainBlockContainer"] textarea,
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] {
+    font-size: 15px !important;
+}
+
+/* Buttons */
+.stButton button,
+[data-testid="stFormSubmitButton"] button,
+[data-testid="stDownloadButton"] button {
+    font-size: 15px !important;
+    min-height: 42px;
+}
+
+/* Dashboard metrics */
+.metric-card p,
+.metric-card span {
+    font-size: 14px !important;
+}
+
+.metric-card h2 {
+    font-size: 30px !important;
+}
+
+/* Custom cards and report details */
+.card-box p,
+.item-info p,
+.item-info b {
+    font-size: 15px !important;
+}
+
+.badge-green,
+.badge-amber,
+.item-status {
+    font-size: 13px !important;
+}
+
+/* Tabs and expanders */
+[data-testid="stTabs"] button {
+    font-size: 15px !important;
+}
+
+[data-testid="stExpander"] summary {
+    font-size: 15px !important;
+}
+
+/* Alerts and helper text */
+[data-testid="stAlert"] p,
+[data-testid="stCaptionContainer"] {
+    font-size: 14px !important;
+}
+
+/* =====================================
+   GLOBAL READABILITY IMPROVEMENT
+===================================== */
+
+/* Base application text */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    font-size: 17px !important;
+}
+
+/* Main content text */
+[data-testid="stMainBlockContainer"] p,
+[data-testid="stMainBlockContainer"] li,
+[data-testid="stMainBlockContainer"] label,
+[data-testid="stMainBlockContainer"] span {
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+/* Headings */
+[data-testid="stMainBlockContainer"] h1 {
+    font-size: 32px !important;
+}
+
+[data-testid="stMainBlockContainer"] h2 {
+    font-size: 27px !important;
+}
+
+[data-testid="stMainBlockContainer"] h3 {
+    font-size: 23px !important;
+}
+
+[data-testid="stMainBlockContainer"] h4 {
+    font-size: 19px !important;
+}
+
+/* Sidebar text */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] span {
+    font-size: 15px !important;
+}
+
+/* Input fields and dropdowns */
+[data-testid="stMainBlockContainer"] input,
+[data-testid="stMainBlockContainer"] textarea,
+[data-testid="stMainBlockContainer"] [data-baseweb="select"] {
+    font-size: 16px !important;
+}
+
+/* Buttons */
+.stButton button,
+[data-testid="stFormSubmitButton"] button {
+    font-size: 16px !important;
+    min-height: 44px;
+}
+
+/* Metric cards */
+.metric-card p {
+    font-size: 13px !important;
+}
+
+.metric-card h2 {
+    font-size: 30px !important;
+}
+
+.metric-card span {
+    font-size: 14px !important;
+}
+
+/* Custom cards */
+.card-box p,
+.item-info p {
+    font-size: 15px !important;
+}
+
+.card-box h4,
+.item-info b {
+    font-size: 18px !important;
+}
+
+/* Status labels */
+.item-status,
+.badge-green,
+.badge-amber {
+    font-size: 12px !important;
+}

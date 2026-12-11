@@ -1,0 +1,55 @@
+
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+secrets.json
+
+# Large datasets
+data/Final_Augmented_dataset_Diseases_and_Symptoms.csv
+data/kaggle_diseases_symptoms/
+data/raw/
+data/processed/
+
+# Large legacy model
+models/medisense_random_forest.pkl
+
+# User uploads and generated files
+uploads/*
+!uploads/.gitkeep
+
+# Backups and logs
+backups/
+integration_backup_*/
+frontend_auth_backup_*/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*_backup*.py
+*.bak
+*.bak.*
+*.pre_profile_setup.bak
+
+backend/app_before_database.py

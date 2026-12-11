@@ -1,0 +1,587 @@
+{
+  "model_version": "1.1.0",
+  "trained_at": "2026-12-09T21:03:49.999374+00:00",
+  "random_seed": 42,
+  "evaluation_methodology": "Leakage-free StratifiedGroupKFold grouped by disease (prognosis), ensuring zero shared diseases or near-duplicate disease templates between train and test.",
+  "dataset": {
+    "name": "Columbia University DBMI Disease-Symptom Knowledge Profiles (MIT Repo)",
+    "license": "MIT",
+    "source_url": "https://github.com/mihir-m-gandhi/Disease-Prediction-from-Symptoms",
+    "raw_total_rows": 4961,
+    "missing_symptom_values_imputed": 0,
+    "zero_symptom_rows_dropped": 0,
+    "exact_duplicates_removed": 4657,
+    "unique_profiles_retained": 304,
+    "num_symptom_features": 131,
+    "num_conditions": 41,
+    "num_specialists": 8,
+    "conflicting_identical_symptom_vectors": 0,
+    "specialist_distribution": {
+      "Gastroenterologist": 94,
+      "General Physician": 67,
+      "Endocrinologist": 35,
+      "Pulmonologist": 25,
+      "Dermatologist": 23,
+      "Neurologist": 22,
+      "Cardiologist": 19,
+      "Orthopedist": 19
+    }
+  },
+  "splits": {
+    "train_fold_size": 109,
+    "validation_fold_size": 96,
+    "held_out_unseen_disease_test_size": 99,
+    "held_out_unseen_diseases": 13,
+    "test_to_train_min_jaccard_distance_mean": 0.6834,
+    "test_to_train_min_jaccard_distance_min": 0.25,
+    "deduplicated_and_disease_grouped": true
+  },
+  "selected_specialist_model": "RandomForest_Balanced_200",
+  "selected_specialist_params": {
+    "n_estimators": 200,
+    "max_depth": 14,
+    "class_weight": "balanced"
+  },
+  "selected_condition_model": "LogisticRegression_Balanced_C0.25",
+  "symptom_features": [
+    "itching",
+    "skin_rash",
+    "nodal_skin_eruptions",
+    "continuous_sneezing",
+    "shivering",
+    "chills",
+    "joint_pain",
+    "stomach_pain",
+    "acidity",
+    "ulcers_on_tongue",
+    "muscle_wasting",
+    "vomiting",
+    "burning_micturition",
+    "spotting_urination",
+    "fatigue",
+    "weight_gain",
+    "anxiety",
+    "cold_hands_and_feets",
+    "mood_swings",
+    "weight_loss",
+    "restlessness",
+    "lethargy",
+    "patches_in_throat",
+    "irregular_sugar_level",
+    "cough",
+    "high_fever",
+    "sunken_eyes",
+    "breathlessness",
+    "sweating",
+    "dehydration",
+    "indigestion",
+    "headache",
+    "yellowish_skin",
+    "dark_urine",
+    "nausea",
+    "loss_of_appetite",
+    "pain_behind_the_eyes",
+    "back_pain",
+    "constipation",
+    "abdominal_pain",
+    "diarrhoea",
+    "mild_fever",
+    "yellow_urine",
+    "yellowing_of_eyes",
+    "acute_liver_failure",
+    "fluid_overload",
+    "swelling_of_stomach",
+    "swelled_lymph_nodes",
+    "malaise",
+    "blurred_and_distorted_vision",
+    "phlegm",
+    "throat_irritation",
+    "redness_of_eyes",
+    "sinus_pressure",
+    "runny_nose",
+    "congestion",
+    "chest_pain",
+    "weakness_in_limbs",
+    "fast_heart_rate",
+    "pain_during_bowel_movements",
+    "pain_in_anal_region",
+    "bloody_stool",
+    "irritation_in_anus",
+    "neck_pain",
+    "dizziness",
+    "cramps",
+    "bruising",
+    "obesity",
+    "swollen_legs",
+    "swollen_blood_vessels",
+    "puffy_face_and_eyes",
+    "enlarged_thyroid",
+    "brittle_nails",
+    "swollen_extremeties",
+    "excessive_hunger",
+    "extra_marital_contacts",
+    "drying_and_tingling_lips",
+    "slurred_speech",
+    "knee_pain",
+    "hip_joint_pain",
+    "muscle_weakness",
+    "stiff_neck",
+    "swelling_joints",
+    "movement_stiffness",
+    "spinning_movements",
+    "loss_of_balance",
+    "unsteadiness",
+    "weakness_of_one_body_side",
+    "loss_of_smell",
+    "bladder_discomfort",
+    "foul_smell_of_urine",
+    "continuous_feel_of_urine",
+    "passage_of_gases",
+    "internal_itching",
+    "toxic_look_(typhos)",
+    "depression",
+    "irritability",
+    "muscle_pain",
+    "altered_sensorium",
+    "red_spots_over_body",
+    "belly_pain",
+    "abnormal_menstruation",
+    "dischromic_patches",
+    "watering_from_eyes",
+    "increased_appetite",
+    "polyuria",
+    "family_history",
+    "mucoid_sputum",
+    "rusty_sputum",
+    "lack_of_concentration",
+    "visual_disturbances",
+    "receiving_blood_transfusion",
+    "receiving_unsterile_injections",
+    "coma",
+    "stomach_bleeding",
+    "distention_of_abdomen",
+    "history_of_alcohol_consumption",
+    "blood_in_sputum",
+    "prominent_veins_on_calf",
+    "palpitations",
+    "painful_walking",
+    "pus_filled_pimples",
+    "blackheads",
+    "scurring",
+    "skin_peeling",
+    "silver_like_dusting",
+    "small_dents_in_nails",
+    "inflammatory_nails",
+    "blister",
+    "red_sore_around_nose",
+    "yellow_crust_ooze"
+  ],
+  "specialist_labels": [
+    "Cardiologist",
+    "Dermatologist",
+    "Endocrinologist",
+    "Gastroenterologist",
+    "General Physician",
+    "Neurologist",
+    "Orthopedist",
+    "Pulmonologist"
+  ],
+  "condition_labels": [
+    "Acne",
+    "Acute Cardiac Event (Heart Attack)",
+    "Alcoholic hepatitis",
+    "Allergy",
+    "Arthritis",
+    "Bronchial Asthma",
+    "Cervical spondylosis",
+    "Chickenpox",
+    "Chronic cholestasis",
+    "Common Cold",
+    "Dengue",
+    "Diabetes",
+    "Drug Reaction",
+    "Fungal infection",
+    "GERD",
+    "Gastroenteritis",
+    "HIV / AIDS",
+    "Hemorrhoids",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Hypertension",
+    "Hyperthyroidism",
+    "Hypoglycemia",
+    "Hypothyroidism",
+    "Impetigo",
+    "Jaundice",
+    "Malaria",
+    "Migraine",
+    "Osteoarthritis",
+    "Paroxysmal Positional Vertigo",
+    "Peptic Ulcer Disease",
+    "Pneumonia",
+    "Psoriasis",
+    "Stroke / Intracranial Hemorrhage",
+    "Tuberculosis",
+    "Typhoid",
+    "Urinary tract infection",
+    "Varicose veins"
+  ],
+  "confidence_policy": {
+    "min_recognized_symptoms": 2,
+    "min_top_probability": 0.45,
+    "min_top2_margin": 0.12,
+    "unseen_disease_confident_coverage": 0.5757575757575758,
+    "unseen_disease_confident_accuracy": 0.9824561403508771
+  },
+  "baselines": {
+    "dummy_most_frequent_unseen_disease_test": {
+      "accuracy": 0.32323232323232326,
+      "balanced_accuracy": 0.125,
+      "macro_precision": 0.04040404040404041,
+      "macro_recall": 0.125,
+      "macro_f1": 0.061068702290076333,
+      "weighted_f1": 0.15791502814403577,
+      "log_loss": 24.393179566372208,
+      "top_3_accuracy": 0.47474747474747475
+    },
+    "bernoulli_nb_untuned_unseen_disease_test": {
+      "accuracy": 0.696969696969697,
+      "balanced_accuracy": 0.6998387896825398,
+      "macro_precision": 0.6334201201848261,
+      "macro_recall": 0.6998387896825398,
+      "macro_f1": 0.6242013512249176,
+      "weighted_f1": 0.6850841744935124,
+      "log_loss": 3.519809219204106,
+      "top_3_accuracy": 0.8181818181818182
+    }
+  },
+  "tuning_results": [
+    {
+      "model_name": "LogisticRegression_Balanced_C0.05",
+      "params": {
+        "C": 0.05,
+        "class_weight": "balanced"
+      },
+      "group_cv_accuracy_mean": 0.7607535600654867,
+      "group_cv_accuracy_std": 0.02193106889629837,
+      "group_cv_balanced_acc_mean": 0.7001856609871625,
+      "group_cv_macro_f1_mean": 0.6472183474265395,
+      "val_metrics": {
+        "accuracy": 0.7916666666666666,
+        "balanced_accuracy": 0.786212404550413,
+        "macro_precision": 0.693003251663642,
+        "macro_recall": 0.786212404550413,
+        "macro_f1": 0.7229166666666667,
+        "weighted_f1": 0.7748263888888888,
+        "log_loss": 0.8119362492037571,
+        "top_3_accuracy": 0.9375
+      }
+    },
+    {
+      "model_name": "LogisticRegression_Balanced_C0.25",
+      "params": {
+        "C": 0.25,
+        "class_weight": "balanced"
+      },
+      "group_cv_accuracy_mean": 0.7606483412102678,
+      "group_cv_accuracy_std": 0.015717692694084472,
+      "group_cv_balanced_acc_mean": 0.7015745498760514,
+      "group_cv_macro_f1_mean": 0.6478827293409214,
+      "val_metrics": {
+        "accuracy": 0.7916666666666666,
+        "balanced_accuracy": 0.786212404550413,
+        "macro_precision": 0.693003251663642,
+        "macro_recall": 0.786212404550413,
+        "macro_f1": 0.7229166666666667,
+        "weighted_f1": 0.7748263888888888,
+        "log_loss": 0.6663083150775648,
+        "top_3_accuracy": 0.9375
+      }
+    },
+    {
+      "model_name": "ComplementNB_alpha0.5",
+      "params": {
+        "alpha": 0.5
+      },
+      "group_cv_accuracy_mean": 0.7096104392549347,
+      "group_cv_accuracy_std": 0.017211442869951337,
+      "group_cv_balanced_acc_mean": 0.6750217780348855,
+      "group_cv_macro_f1_mean": 0.6089699580411936,
+      "val_metrics": {
+        "accuracy": 0.6770833333333334,
+        "balanced_accuracy": 0.6903826888399118,
+        "macro_precision": 0.6555072786690435,
+        "macro_recall": 0.6903826888399118,
+        "macro_f1": 0.6273247462737651,
+        "weighted_f1": 0.6173182888447725,
+        "log_loss": 1.45130059462808,
+        "top_3_accuracy": 0.9270833333333334
+      }
+    },
+    {
+      "model_name": "RandomForest_Balanced_200",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 14,
+        "class_weight": "balanced"
+      },
+      "group_cv_accuracy_mean": 0.7664488925956815,
+      "group_cv_accuracy_std": 0.015859979689365943,
+      "group_cv_balanced_acc_mean": 0.7448457714081426,
+      "group_cv_macro_f1_mean": 0.6794848431280668,
+      "val_metrics": {
+        "accuracy": 0.78125,
+        "balanced_accuracy": 0.7807776219417173,
+        "macro_precision": 0.6756528904665314,
+        "macro_recall": 0.7807776219417173,
+        "macro_f1": 0.7090924426450742,
+        "weighted_f1": 0.7618477282950967,
+        "log_loss": 0.7327084219721285,
+        "top_3_accuracy": 0.9375
+      }
+    },
+    {
+      "model_name": "RandomForest_Balanced_300",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "group_cv_accuracy_mean": 0.7525667608809812,
+      "group_cv_accuracy_std": 0.013181041399064173,
+      "group_cv_balanced_acc_mean": 0.7337955859354027,
+      "group_cv_macro_f1_mean": 0.6758103994358309,
+      "val_metrics": {
+        "accuracy": 0.7708333333333334,
+        "balanced_accuracy": 0.7753428393330217,
+        "macro_precision": 0.6636140819964349,
+        "macro_recall": 0.7753428393330217,
+        "macro_f1": 0.6971162900188324,
+        "weighted_f1": 0.752619860326428,
+        "log_loss": 0.7841642271081385,
+        "top_3_accuracy": 0.9375
+      }
+    },
+    {
+      "model_name": "CalibratedLinearSVC_C0.1",
+      "params": {
+        "C": 0.1,
+        "calibration": "sigmoid"
+      },
+      "group_cv_accuracy_mean": 0.6491269730948631,
+      "group_cv_accuracy_std": 0.029563236317090826,
+      "group_cv_balanced_acc_mean": 0.5376925947642576,
+      "group_cv_macro_f1_mean": 0.48104149188001727,
+      "val_metrics": {
+        "accuracy": 0.7916666666666666,
+        "balanced_accuracy": 0.6605654066208064,
+        "macro_precision": 0.6627299783549784,
+        "macro_recall": 0.6605654066208064,
+        "macro_f1": 0.6572244956104647,
+        "weighted_f1": 0.7664096516028169,
+        "log_loss": 0.8511866490288317,
+        "top_3_accuracy": 0.9375
+      }
+    }
+  ],
+  "specialist_final_metrics": {
+    "group_cv_3fold": {
+      "accuracy_mean": 0.7664488925956815,
+      "accuracy_std": 0.015859979689365943,
+      "balanced_accuracy_mean": 0.7448457714081426,
+      "macro_f1_mean": 0.6794848431280668
+    },
+    "test": {
+      "accuracy": 0.7878787878787878,
+      "balanced_accuracy": 0.7910714285714286,
+      "macro_precision": 0.8700960497835497,
+      "macro_recall": 0.7910714285714286,
+      "macro_f1": 0.771772638022638,
+      "weighted_f1": 0.7632879266212599,
+      "log_loss": 1.1948245961490498,
+      "top_3_accuracy": 0.8787878787878788
+    },
+    "symptom_dropout_50pct_test": {
+      "accuracy": 0.7701149425287356,
+      "balanced_accuracy": 0.7328993055555555,
+      "macro_precision": 0.7478991596638656,
+      "macro_recall": 0.7328993055555555,
+      "macro_f1": 0.7097884958179076,
+      "weighted_f1": 0.7670616289277546,
+      "log_loss": 0.9463105858899306,
+      "top_3_accuracy": 0.9195402298850575,
+      "evaluated_samples": 87
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        8,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    ],
+    "classification_report": {
+      "Cardiologist": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+      },
+      "Dermatologist": {
+        "precision": 0.6363636363636364,
+        "recall": 1.0,
+        "f1-score": 0.7777777777777778,
+        "support": 7.0
+      },
+      "Endocrinologist": {
+        "precision": 0.5625,
+        "recall": 1.0,
+        "f1-score": 0.72,
+        "support": 9.0
+      },
+      "Gastroenterologist": {
+        "precision": 0.7619047619047619,
+        "recall": 1.0,
+        "f1-score": 0.8648648648648649,
+        "support": 32.0
+      },
+      "General Physician": {
+        "precision": 1.0,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.6,
+        "support": 21.0
+      },
+      "Neurologist": {
+        "precision": 1.0,
+        "recall": 0.3,
+        "f1-score": 0.46153846153846156,
+        "support": 10.0
+      },
+      "Orthopedist": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Pulmonologist": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9.0
+      },
+      "accuracy": 0.7878787878787878,
+      "macro avg": {
+        "precision": 0.8700960497835497,
+        "recall": 0.7910714285714286,
+        "f1-score": 0.771772638022638,
+        "support": 99.0
+      },
+      "weighted avg": {
+        "precision": 0.8575555336918973,
+        "recall": 0.7878787878787878,
+        "f1-score": 0.7632879266212599,
+        "support": 99.0
+      }
+    }
+  },
+  "condition_screening_metrics": {
+    "template_variant_test_note": "Evaluated across same-disease profile variants; inflates on full templates, drops under partial symptoms.",
+    "test_full_profile": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "log_loss": 0.13264157347607317,
+      "top_3_accuracy": 1.0
+    },
+    "test_50pct_symptom_dropout": {
+      "accuracy": 0.8679245283018868,
+      "balanced_accuracy": 0.8970588235294118,
+      "macro_precision": 0.9257142857142857,
+      "macro_recall": 0.8714285714285714,
+      "macro_f1": 0.8734693877551021,
+      "weighted_f1": 0.8831985624438454,
+      "log_loss": 1.0271970663801937,
+      "top_3_accuracy": 0.9433962264150944
+    }
+  }
+}
