@@ -18,8 +18,18 @@ if "MEDISENSE_API_URL" not in os.environ and _ENV_FILE.exists():
             os.environ.setdefault("MEDISENSE_API_URL", _ln.split("=", 1)[1].strip())
             break
 
-API_URL = os.getenv("MEDISENSE_API_URL", "http://127.0.0.1:5001").rstrip("/")
 
+try:
+    import streamlit as st
+    _secret_api_url = st.secrets.get("MEDISENSE_API_URL", "")
+except Exception:
+    _secret_api_url = ""
+
+API_URL = (
+    os.getenv("MEDISENSE_API_URL")
+    or _secret_api_url
+    or "http://127.0.0.1:5001"
+).rstrip("/")
 
 def _get_session_auth_token() -> str:
     """Safely read the current Streamlit session Bearer token if running inside Streamlit."""
